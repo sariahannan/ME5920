@@ -1,0 +1,31 @@
+{
+  "model": "convnext_tiny (ImageNet-1k pretrained)",
+  "dataset": "rangeland_weeds_australia",
+  "num_classes": 9,
+  "class_names": [
+    "chinee_apple",
+    "lantana",
+    "negative",
+    "parkinsonia",
+    "parthenium",
+    "prickly_acacia",
+    "rubber_vine",
+    "siam_weed",
+    "snake_weed"
+  ],
+  "test_size": 1800,
+  "test_loss": 2.1803022056155736,
+  "test_top1_acc": 0.16777777777777778,
+  "test_top5_acc": 0.6411111111111111,
+  "per_class_top1_acc": {
+    "chinee_apple": 0.17,
+    "lantana": 0.63,
+    "negative": 0.05,
+    "parkinsonia": 0.205,
+    "parthenium": 0.02,
+    "prickly_acacia": 0.27,
+    "rubber_vine": 0.025,
+    "siam_weed": 0.015,
+    "snake_weed": 0.125
+  }
+}
